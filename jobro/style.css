@@ -20,3 +20,4 @@ h1{font-size:clamp(2rem,7vw,3.8rem);letter-spacing:-.055em;margin:.4em 0}
 h2{font-size:1.35rem;margin:1.8em 0 .4em;letter-spacing:-.02em}
 p{margin:.5em 0}main>p:first-child,footer{color:var(--muted);font-size:.92rem}
 footer{border-top:1px solid var(--line);padding-top:1.2rem;justify-content:space-between}
+.markets{margin-top:1rem;font-size:1rem}.markets summary{cursor:pointer;color:var(--accent);width:fit-content}.markets nav{gap:0 1.15rem}.lead{border-left:4px solid #ff6300;padding-left:1rem;font-size:1.28rem;font-weight:600}main h1{overflow-wrap:anywhere}html:lang(ja) h1,html:lang(zh) h1,html:lang(ko) h1{line-height:1.3}
